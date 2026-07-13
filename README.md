@@ -1,2 +1,21 @@
-# flask_project
-A simple Flask-based login application with HTML, CSS, and JavaScript. The project demonstrates frontend and backend integration, form handling, and basic authentication workflow.
+Secure User Authentication System
+  A Flask-based web application developed using Python, Flask, HTML5, CSS3, and JavaScript. The project demonstrates secure user authentication, session management, and frontend-backend integration.
+
+Features
+ User Registration
+ User Login
+ Session Management
+ Protected Dashboard
+ Logout Functionality
+ Client-side Form Validation
+ Responsive User Interface
+
+Technologies
+Python
+Flask
+HTML5
+CSS3
+javaScript
+
+Author
+Vinothini V
